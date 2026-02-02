@@ -1,6 +1,10 @@
 [package]
 name = "pg_distiller"
 version = "0.1.0"
+authors = ["Oleg Potapenko"]
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0.100"
+tokio = { version = "1.49", features = ["full"] }
+clap = { version = "4.5", features = ["derive"] }
